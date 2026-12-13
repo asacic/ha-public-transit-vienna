@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Find a stop",
+        "data": {
+          "query": "Stop name"
+        }
+      },
+      "stop": {
+        "title": "Choose a stop",
+        "data": {
+          "stop": "Stop"
+        }
+      },
+      "filters": {
+        "title": "Departure settings",
+        "description": "Leave lines empty to select them on the dashboard. Separate multiple lines with commas.",
+        "data": {
+          "lines": "Lines (e.g. 70A, 266)",
+          "direction": "Destination filter",
+          "interval": "Refresh interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to contact Scotty",
+      "no_stops": "No matching stops"
+    },
+    "abort": {
+      "already_configured": "This stop is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Departure settings",
+        "data": {
+          "lines": "Lines (comma-separated)",
+          "direction": "Destination filter",
+          "interval": "Refresh interval (seconds)"
+        }
+      }
+    }
+  }
+}

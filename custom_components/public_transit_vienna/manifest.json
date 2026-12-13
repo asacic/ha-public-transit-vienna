@@ -1,0 +1,19 @@
+{
+  "domain": "public_transit_vienna",
+  "name": "Public Transit Vienna",
+  "version": "1.1.0",
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "dependencies": [
+    "http",
+    "frontend",
+    "lovelace"
+  ],
+  "codeowners": [
+    "@asacic"
+  ],
+  "integration_type": "service",
+  "documentation": "https://github.com/asacic/ha-public-transit-vienna",
+  "issue_tracker": "https://github.com/asacic/ha-public-transit-vienna/issues"
+}
